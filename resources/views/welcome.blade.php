@@ -4,9 +4,16 @@
         <meta charset="UTF-8">
         <title>Worhshop</title>
         <link rel="stylesheet" href="css/mycss.css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
         <style>
             h1{
                 color: rgb(211, 23, 111);
+            }
+
+            body {
+            font-family: "Archivo Black", sans-serif;
             }
 
             .form-row {
