@@ -5,15 +5,21 @@
         <title>Worhshop</title>
         <link rel="stylesheet" href="css/mycss.css"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
         <style>
             h1{
                 color: rgb(211, 23, 111);
             }
 
             body {
-            font-family: "Archivo Black", sans-serif;
+                display: flex;
+                justify-content: center; /* จัดกึ่งกลางแนวนอน (ซ้าย-ขวา) */
+                align-items: center;     /* จัดกึ่งกลางแนวตั้ง (บน-ล่าง) */
+                min-height: 100vh;       /* ให้ความสูงเต็มหน้าจอ 100% */
+                margin: 0;
+                font-family: "Archivo Black", sans-serif;
+
             }
 
             .form-row {
@@ -24,13 +30,18 @@
             width: 200px; 
             font-weight: bold;
             }
+            .container{
+                padding: 20px;
+                border: 1px solid #ccc;  /* ใส่เส้นกรอบบาง ๆ รอบฟอร์ม (ลบออกได้ถ้าไม่ต้องการ) */
+                border-radius: 10px;
+            }
         </style>
     <head>
 
     <body>
         <h1>Workshop #HTML - FORM</h1>
-
-        <form>
+        <div class="container">
+            <form>
             <div class="form-row">
                 <label>ชื่อ</label>
                 <input type="text" name="name">
@@ -91,10 +102,9 @@
                 <input type="reset" value="reset"> 
                 <input type="submit" value="submit" style="margin-left: 200px;">
             </div>
-
-            
-
         </form>
+
+        </div>
 
     <body>
 </html> 
